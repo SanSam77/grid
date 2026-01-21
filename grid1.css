@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    bottom: 0;
+    box-sizing: border-box;
+
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    grid-template-rows: 100px 100px 100px 100px;
+}
+.box{
+    background-color: red;
+    color: white;
+    font-size: 22px;
+}
